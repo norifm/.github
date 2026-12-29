@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://norifm.com">norifm.com</a> ·
-  <a href="https://norifm.com/#download">Download</a> ·
-  <a href="https://norifm.com/docs/">Docs</a>
+  <a href="https://nori.fm">nori.fm</a> ·
+  <a href="https://nori.fm/#download">Download</a> ·
+  <a href="https://nori.fm/docs/">Docs</a>
 </p>
 
 <p align="center">
